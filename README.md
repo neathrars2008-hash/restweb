@@ -57,11 +57,9 @@ The completed page includes a restaurant introduction, story, seasonal menu with
 
 ### Screenshots
 
-Screenshots were captured from the rendered page:
+![alt text](<Screenshot 2026-12-21 020329.png>) ![alt text](final.png) ![alt text](<Screenshot 2026-12-21 020137.png>) ![alt text](<Screenshot 2026-12-21 020219.png>) ![alt text](<Screenshot 2026-12-21 020240.png>) ![alt text](<Screenshot 2026-12-21 020259.png>)
 
-![Desktop full-page screenshot](screenshots/restaurant-desktop.png)
 
-![Mobile screenshot](screenshots/restaurant-mobile.png)
 
 ### Validation
 
