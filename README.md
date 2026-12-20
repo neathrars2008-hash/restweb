@@ -1,7 +1,7 @@
 # Ex.07 Restaurant Website
 
 ## Date:
-21 December 2026
+21/12/2026
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -57,7 +57,7 @@ The completed page includes a restaurant introduction, story, seasonal menu with
 
 ### Screenshots
 
-![alt text](<Screenshot 2026-12-21 020329.png>) ![alt text](final.png) ![alt text](<Screenshot 2026-12-21 020137.png>) ![alt text](<Screenshot 2026-12-21 020219.png>) ![alt text](<Screenshot 2026-12-21 020240.png>) ![alt text](<Screenshot 2026-12-21 020259.png>)
+![alt text](<Screenshot 2026-12-21 020329.png>) ![alt text](<Screenshot 2026-12-21 020137.png>) ![alt text](<Screenshot 2026-12-21 020219.png>) ![alt text](<Screenshot 2026-12-21 020240.png>) ![alt text](<Screenshot 2026-12-21 020259.png>)
 
 
 
